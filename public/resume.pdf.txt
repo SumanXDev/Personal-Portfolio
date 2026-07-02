@@ -1,0 +1,2 @@
+Replace this file: delete resume.pdf.txt and put your real resume.pdf here.
+The "DOWNLOAD RESUME" button on the site points to /resume.pdf
